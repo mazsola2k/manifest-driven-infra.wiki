@@ -59,6 +59,18 @@ Maintain service metadata linked to manifests and owners using tools for providi
 ### Phase 7: Demo & Documentation
 Showing the Git-to-cluster workflow, visualize system relationships, and package documentation and dashboards
 
+| Workflow Level / Layer        | Description                                   | Open-Source Examples                     | Commercial / Enterprise Examples              |
+|------------------------------|-----------------------------------------------|------------------------------------------|----------------------------------------------|
+| Design & Define              | Service modeling, manifest design, metadata  | Backstage, NetBox, OpenAPI, Swagger      | ServiceNow CMDB, BMC Helix, Cherwell          |
+| Manifest & Configuration Build| Create declarative manifests & templates     | Kubernetes YAML, Helm, Kustomize          | Red Hat Ansible Automation Platform, Pulumi   |
+| GitOps Integration           | Git-driven deployment and sync pipelines      | FluxCD, ArgoCD, Jenkins X                 | GitLab CI/CD, GitHub Actions Enterprise       |
+| Platform Delivery /          | Automate deployment, policy enforcement       | Kratix, Crossplane, OpenShift Pipelines  | VMware Tanzu, Red Hat OpenShift, Harness       |
+| Orchestration               |                                               |                                          |                                              |
+| VM/Container Provisioning    | Deploy and manage VMs and containers          | KubeVirt, QEMU/libvirt, Docker, containerd| VMware vSphere, Nutanix AHV, OpenStack         |
+| Configuration Management     | In-VM/container config and software setup     | Ansible, Chef, Puppet                     | Red Hat Ansible Automation Platform, SaltStack |
+| Observability & Monitoring   | Metrics, logs, tracing across workloads       | Prometheus, Grafana, Loki, Jaeger        | Datadog, New Relic, Dynatrace                   |
+| Service Catalog / CMDB       | Inventory and metadata tracking of services   | Backstage, NetBox, RCMDB                  | ServiceNow CMDB, BMC Helix, Device42            |
+| Documentation & Demo         | Documentation, visualization, presentations   | MkDocs, Sphinx, Docusaurus                | Confluence, SharePoint                           |
 
 
 
