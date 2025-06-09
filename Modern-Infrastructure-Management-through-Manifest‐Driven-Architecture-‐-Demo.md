@@ -72,7 +72,7 @@ Showing the Git-to-cluster workflow, visualize system relationships, and package
 | Configuration Management     | In-VM/container config and software setup     | Ansible, Chef, Puppet                     | Red Hat Ansible Automation Platform, SaltStack |
 | Observability & Monitoring   | Metrics, logs, tracing across workloads       | Prometheus, Grafana, Loki, Jaeger        | Datadog, New Relic, Dynatrace                   |
 | Service Catalog / CMDB       | Inventory and metadata tracking of services   | Backstage, NetBox, RCMDB                  | ServiceNow CMDB, BMC Helix, Device42            |
-| Documentation & Demo         | Documentation, visualization, presentations   | MkDocs, Sphinx, Docusaurus                | Confluence, SharePoint                           |
+
 
 
 
