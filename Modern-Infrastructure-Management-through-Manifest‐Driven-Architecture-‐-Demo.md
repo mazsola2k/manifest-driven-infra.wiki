@@ -45,7 +45,7 @@ Identify target systems—VMs (Windows/Linux), databases, and monitoring tools. 
 Create YAML manifests for VMs, containerized databases, and observability tools like Prometheus and Grafana. Define service catalog entries to maintain metadata and ownership.
 
 ### Phase 3: GitOps Integration
-Store manifests in Git and optionally use GitOps tools (FluxCD/ArgoCD) to automate deployment and synchronization, enabling auditability and consistent environment states.
+Store manifests in Git and optionally use GitOps tools to automate deployment and synchronization, enabling auditability and consistent environment states.
 
 ### Phase 4: Provision & Configure VMs
 Launch virtual machines with KubeVirt, leveraging automation scripts where possible for OS and base service setup, with manual or scripted database configuration as needed.
@@ -54,10 +54,10 @@ Launch virtual machines with KubeVirt, leveraging automation scripts where possi
 Deploy exporters on both VMs and containers, configure Prometheus scraping, and build Grafana dashboards to ensure end-to-end monitoring coverage.
 
 ### Phase 6: Service Catalog / Logical CMDB
-Maintain service metadata linked to manifests and owners using tools like Backstage or NetBox, providing a dynamic, version-controlled inventory of infrastructure components.
+Maintain service metadata linked to manifests and owners using tools for providing a dynamic, version-controlled inventory of infrastructure components.
 
 ### Phase 7: Demo & Documentation
-Prepare clear walkthroughs showing the Git-to-cluster workflow, visualize system relationships, and package documentation and dashboards for stakeholders.
+Showing the Git-to-cluster workflow, visualize system relationships, and package documentation and dashboards
 
 
 
