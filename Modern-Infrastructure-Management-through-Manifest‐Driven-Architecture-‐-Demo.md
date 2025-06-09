@@ -61,7 +61,7 @@ Showing the Git-to-cluster workflow, visualize system relationships, and package
 
 ## Available building blocks / alternatives
 
-| Workflow Level / Layer        | Description                                   | Open-Source Examples                     | Commercial / Enterprise Examples              |
+| Workflow Level / Layer        | Description                                   | Open-Source alternatives                | Commercial Alternatives                                                 |
 |------------------------------|-----------------------------------------------|------------------------------------------|----------------------------------------------|
 | Design & Define              | Service modeling, manifest design, metadata  | Backstage, NetBox, OpenAPI, Swagger      | ServiceNow CMDB, BMC Helix, Cherwell          |
 | Manifest & Configuration Build| Create declarative manifests & templates     | Kubernetes YAML, Helm, Kustomize          | Red Hat Ansible Automation Platform, Pulumi   |
