@@ -25,3 +25,13 @@ This approach aligns with the principles of:
 ✅ CMDB modernization — replacing static inventories with live, manifest-bound catalogs
 
 Ultimately, this project offers a practical and adaptable reference implementation for organizations seeking to manage both legacy and cloud-native infrastructure in a consistent, auditable, and scalable way.
+
+* End-to-End Workflow Overview
+
+* Demonstrate infrastructure + application + observability lifecycle using:
+
+* Manifests (Git as source of truth)
+
+* Kubernetes (K8S, containers + VM lifecycle via KubeVirt)
+
+* Fully manifest-driven
