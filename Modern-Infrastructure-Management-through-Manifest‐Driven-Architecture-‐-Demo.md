@@ -59,7 +59,7 @@ Maintain service metadata linked to manifests and owners using tools for providi
 ### Phase 7: Demo & Documentation
 Showing the Git-to-cluster workflow, visualize system relationships, and package documentation and dashboards
 
-## Alternative building blocks
+## Available building blocks / alternatives
 
 | Workflow Level / Layer        | Description                                   | Open-Source Examples                     | Commercial / Enterprise Examples              |
 |------------------------------|-----------------------------------------------|------------------------------------------|----------------------------------------------|
