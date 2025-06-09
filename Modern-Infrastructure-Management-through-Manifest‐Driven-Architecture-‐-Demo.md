@@ -59,6 +59,8 @@ Maintain service metadata linked to manifests and owners using tools for providi
 ### Phase 7: Demo & Documentation
 Showing the Git-to-cluster workflow, visualize system relationships, and package documentation and dashboards
 
+## Alternative building blocks
+
 | Workflow Level / Layer        | Description                                   | Open-Source Examples                     | Commercial / Enterprise Examples              |
 |------------------------------|-----------------------------------------------|------------------------------------------|----------------------------------------------|
 | Design & Define              | Service modeling, manifest design, metadata  | Backstage, NetBox, OpenAPI, Swagger      | ServiceNow CMDB, BMC Helix, Cherwell          |
