@@ -56,7 +56,7 @@ Deploy exporters on both VMs and containers, configure Prometheus scraping, and 
 ### Phase 6: Service Catalog / Logical CMDB
 Maintain service metadata linked to manifests and owners using tools for providing a dynamic, version-controlled inventory of infrastructure components.
 
-### Phase 7: Demo & Documentation
+### Phase 7: Demo
 Showing the Git-to-cluster workflow, visualize system relationships, and package documentation and dashboards
 
 ## Available building blocks / alternatives
