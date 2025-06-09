@@ -44,7 +44,7 @@ Identify target systems—VMs (Windows/Linux), databases, and monitoring tools. 
 ### Phase 2: Build Declarative Manifests
 Create YAML manifests for VMs, containerized databases, and observability tools like Prometheus and Grafana. Define service catalog entries to maintain metadata and ownership.
 
-### Phase 3: GitOps Integration (Optional)
+### Phase 3: GitOps Integration
 Store manifests in Git and optionally use GitOps tools (FluxCD/ArgoCD) to automate deployment and synchronization, enabling auditability and consistent environment states.
 
 ### Phase 4: Provision & Configure VMs
